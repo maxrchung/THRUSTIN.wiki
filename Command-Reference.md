@@ -1,6 +1,8 @@
 # The Purpose
 Okay. So this page is gonna be a reference for all the commands. I think it's really hopefully gonna be a great way to layout what we have designed and will have been designing for the past and future. You can also use this as a guide or tutorial or instruction manual for all the commands and their uses. You can also use this as a guide or tutorial if you wish to create your own client to connect to the THRUSTIN.rs server. Hit us up with a web socket connection on port 3011.
 
+Wait I don't really know why I'm doing this. We already have .help commands in the game. I don't know.
+
 # A Glossary
 There's probably gonna be some confusion around what we mean by a THRUST. Let's explain things of that nature and possibly confuse you further.
 
@@ -15,41 +17,55 @@ Chief is the host of the lobby. We have a micromeme where we say "Chief is calli
 # Phases
 Now let us dive into all the commands you can use. We shall divide each section up by the respective phase they can be used in then go from there. I don't know how much detail I'm going to put into explaining each command's usage. This might be pretty long so I'm not sure. I'm not sure man.
 
-Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like .help then you can just use .h to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have .help and .house, we have some weird rules for that where I think most likely in this case .house gets shortened down to .ho. (<- Ignore this last period it's just part of English.)
+Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.)
 
 ## Name
 In this phase you're responsible for giving yourself a name. We want you to give yourself a name before you get into game.
 
-### .help
+### `.help`
 Get help explanation for this section.
 
-### .name SWAGGYSWAG
+### `.name SWAGGYSWAG`
 Give yourself the name SWAGGYSWAG. Note that you probably shouldn't put spaces in there I'm not sure what's gonna happen probably bad.
 
 ## Out of Lobby
 The zone outside of lobbies where you can chill and organize yourself.
 
-### .help
+### `.help`
 
-### .join 1
+### `.join 1`
 
-### .list
+### `.list`
 
-### .make
+### `.make`
 
-### .name LEETMAKERiamTHIS
+### `.name LEETMAKERiamTHIS`
 
-### .play
+### `.play`
 
-### .THRUST
+### `.THRUST`
 
-### .THRUST "I'm going to f_____uck a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER"
+### `.THRUST "I'm going to f_____uck a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER"`
 
-### .UNTHRUST
+### `.UNTHRUST`
 
-### .who
+### `.who`
 
 ## In Lobby
+
+### `.help`
+
+### `.info`
+
+### `.leave`
+
+### `.THRUST`
+
+### `.THRUST "yeah _____"
+
+### `.UNTHRUST`
+
+### `.who`
 
 ## In Game (Choosing THRUSTEE)
 
