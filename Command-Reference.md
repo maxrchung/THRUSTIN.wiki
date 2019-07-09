@@ -72,7 +72,7 @@ Change your name to LEETMAKERiamTHIS.
 Join the endless lobby.
 
 ##### `.T(HRUST) ("I'm going to f_____unk a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER")`
-If you do .THRUST by itself, it'll show all your current THRUSTS. If you add quoted arguments, THRUSTEES and THRUSTERS into your personal pile.
+If you do .THRUST by itself, it'll show all your current THRUSTS. If you add quoted arguments, THRUSTEES and THRUSTERS  are added into your personal pile.
 
 ##### `.U(NTHRUST)`
 Destroy all your personal THRUSTS lol.
