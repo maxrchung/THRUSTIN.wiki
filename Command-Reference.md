@@ -1,7 +1,7 @@
 # The Purpose
 Okay. So this page is gonna be a reference for all the commands. I think it's really hopefully gonna be a great way to layout what we have designed and will have been designing for the past and future. You can also use this as a guide or tutorial or instruction manual for all the commands and their uses. You can also use this as a guide or tutorial if you wish to create your own client to connect to the THRUSTIN.rs server. Hit us up with a web socket connection on port 3011.
 
-Wait I don't really know why I'm doing this. We already have .help commands in the game. I don't know.
+Wait I don't really know why I'm doing this. We already have `.help` commands in the game. I don't know.
 
 # Some Points of Interests
 There's probably gonna be some confusion around some things. Let's explain things of that nature and possibly confuse you further.
@@ -24,7 +24,7 @@ I'm sorry about the rude language, really. I don't know what's wrong with me.
 Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with. There is a default set of cards, we call this the house cards, that a lobby by default will use by default. You can toggle this off using `.house`.
 
 ## Aliases
-Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.) Okay I decided I'm going to show the alias separation using parentheses next to the command, e.g. `.h(elp)`.
+Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an `h`. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.) Okay I decided I'm going to show the alias separation using parentheses next to the command, e.g. `.h(elp)`.
 
 ## Overloading
 Some commands are overloaded, meaning putting 0, 1, 2 arguments for a command could lead to different things. I'll try and show this too using (parentheses). There are gonna be repeated commands too since some commands are the same across different phases. I guess I'll just copy paste something for that.
