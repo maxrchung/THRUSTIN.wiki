@@ -171,7 +171,7 @@ When you are a THRUSTER waiting for THRUSTEE to be chosen.
 [See](#kick-heyman)
 
 ##### `.e(nd)`
-(Chief-Only) End the game.
+[See](#end)
 
 ## In Game (THRUSTING into chosen THRUSTEE)
 When a THRUSTEE is chosen and you are a THRUSTER ready to THRUST one of your THRUSTERS into the THRUSTEE.
