@@ -113,18 +113,19 @@ Shows everyone in this lobby.
 (Chief-Only) Set the max amount of players to 3.
 
 ##### `.po(ints) 3`
-(Chief-Only) Set the points 
+(Chief-Only) Set the points max to 3.
 
 ##### `.s(tart)`
-(Chief-Only)
+(Chief-Only) Start the game barring there's no issues.
 
 ##### `.(THRUS)TEE 3`
-(Chief-Only)
+(Chief-Only) Set the number of THRUSTEE choices to 3.
 
 ##### `.(THRUS)TER 3`
-(Chief-Only)
+(Chief-Only) Set the number of THRUSTERS you can have to 3.
 
 ## In Game (Choosing THRUSTEE)
+
 
 ## In Game (Waiting for THRUSTEE)
 
