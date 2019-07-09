@@ -3,13 +3,19 @@ Okay. So this page is gonna be a reference for all the commands. I think it's re
 
 Wait I don't really know why I'm doing this. We already have .help commands in the game. I don't know.
 
-# A Glossary
-There's probably gonna be some confusion around what we mean by a THRUST. Let's explain things of that nature and possibly confuse you further.
+# Some Points of Interests
+There's probably gonna be some confusion around some things. Let's explain things of that nature and possibly confuse you further.
 
 ## THRUSTEE vs THRUSTER vs THRUST What Is The Difference?
 What is the difference? Let's think of this in terms of Cards Against Humanity cards. In Cards Against Humanity the card game of which is the basis of this game, Black cards have underscores that White cards can be inserted into. Let's do an example. Black card: I'm so f~~uck~~ing ____________________. White card: Cool. When put together, you create I'm so f~~uck~~ing <u>Cool.</u>. In THRUSTIN, everything is about THRUSTING in the blank, AKA THRUST in the blank, AKA THRUST in, AKA THRUSTin AKA THRUSTIN. A THRUSTEE is a Black card, AKA I'm so f~~uck~~ing _____. A THRUSTER is a White card, AKA cool. The act of putting the THRUSTER into the THRUSTEE is called a THRUST. QED when you THRUST cool into I'm so f~~uck~~ing _____. that forms I'm so f~~uck~~ing <u>cool</u>. This is slightly a bit more complicated because in our terminology we also call the person who is choosing a THRUSTEE also as the THRUSTEE and the person who is choosing a THRUSTER also as the THRUSTER also because our English is completely brokened.
 
 Also THRUST could also mean adding to your own personal THRUSTEE and THRUSTER collections.
+
+## Aliases
+Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.) Okay I decided I'm going to show the alias separation using parentheses next to the command, e.g. `.h(elp)`.
+
+## Overloading
+Some commands are overloaded, meaning putting 0, 1, 2 arguments for a command could lead to different things. I'll try and show this too using (parentheses). There are gonna be repeated commands too since some commands are the same across different phases. I guess I'll just copy paste something for that.
 
 ## Chief
 Chief is the host of the lobby. We have a micromeme where we say "Chief is callin'" periodically, and this is an attempt to link our life into this game so we took the chance and replaced references of host with Chief. Respect.
@@ -17,35 +23,31 @@ Chief is the host of the lobby. We have a micromeme where we say "Chief is calli
 # Phases
 Now let us dive into all the commands you can use. We shall divide each section up by the respective phase they can be used in then go from there. I don't know how much detail I'm going to put into explaining each command's usage. This might be pretty long so I'm not sure. I'm not sure man.
 
-Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.)
-
 ## Name
 In this phase you're responsible for giving yourself a name. We want you to give yourself a name before you get into game.
 
-### `.help`
+### `.h(elp)`
 Get help explanation for this section.
 
-### `.name SWAGGYSWAG`
+### `.n(ame) SWAGGYSWAG`
 Give yourself the name SWAGGYSWAG. Note that you probably shouldn't put spaces in there I'm not sure what's gonna happen probably bad.
 
 ## Out of Lobby
 The zone outside of lobbies where you can chill and organize yourself.
 
-### `.help`
+### `.h(elp)`
 
-### `.join 1`
+### `.j(oin) 1`
 
-### `.list`
+### `.l(ist)`
 
-### `.make`
+### `.m(ake)`
 
-### `.name LEETMAKERiamTHIS`
+### `.n(ame) LEETMAKERiamTHIS`
 
-### `.play`
+### `.p(lay)`
 
-### `.THRUST`
-
-### `.THRUST "I'm going to f_____uck a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER"`
+### `.THRUST ("I'm going to f_____unk a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER")`
 
 ### `.UNTHRUST`
 
@@ -59,15 +61,29 @@ The zone outside of lobbies where you can chill and organize yourself.
 
 ### `.leave`
 
-### `.THRUST`
-
-### `.THRUST "yeah _____"`
+### `.THRUST ("yeah _____")`
 
 ### `.UNTHRUST`
 
 ### `.who`
 
 ### `.chief TheOtherSwagger`
+
+### `.house`
+
+### `.kick`
+
+### `.password YOOOOoooo0000`
+
+### `.players 3`
+
+### `.points 3`
+
+### `.start`
+
+### `.THRUSTEE`
+
+### `.THRUSTER`
 
 ## In Game (Choosing THRUSTEE)
 
