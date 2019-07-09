@@ -16,9 +16,9 @@ Also THRUST could also mean adding to your own personal THRUSTEE and THRUSTER co
 
 Yeah when you get selected as the best THRUSTER, you get a point and if you get the max points you win.
 
-Yeah it has to be capitalized.
+Yeah anything with THRUST in it has to be capitalized.
 
-I'm sorry about the rude language, really. I don't know what's wrong with me.
+I'm sorry about the rude language, like in general, really, I don't know what's wrong with me.
 
 ## Your THRUSTS ##
 Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with. There is a default set of cards, we call this the house cards, that a lobby by default will use by default. You can toggle this off using `.house`.
