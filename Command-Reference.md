@@ -11,8 +11,13 @@ What is the difference? Let's think of this in terms of Cards Against Humanity c
 
 Also THRUST could also mean adding to your own personal THRUSTEE and THRUSTER collections.
 
+
+
+
+Yeah when you get selected as the best THRUSTER, you get a point and if you get the max points you win.
+
 ## Your THRUSTS ##
-Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with.
+Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with. There is a default set of cards, we call this the house cards, that a lobby by default will use by default. You can toggle this off using `.house`.
 
 ## Aliases
 Oh yeah here's a point to keep note. Aliases can be used to shorten commands, as long if there are no duplicates. AKA if you have a command like `.help` then you can just use `.h` to shorten it down. However, there are cases where this would not make sense, can you think of a case? Well, this can happen if you have another command that starts with an 'h'. AKA if you have `.help` and `.house`, we have some weird rules for that where I think most likely in this case `.house` gets shortened down to `.ho`. (<- Ignore this last period it's just part of English.) Okay I decided I'm going to show the alias separation using parentheses next to the command, e.g. `.h(elp)`.
@@ -26,14 +31,14 @@ Chief is the host of the lobby. We have a micromeme where we say "Chief is calli
 ## Endless Lobby
 We have a thing called an endless lobby that anyone can more easily join and play in. This lobby kind of hangs around mostly forever, until someone gets 256 points, and anyone is pretty much free to join and play unless 2 billion people join.
 
+## They Are Not Case Sensitive
+You can do `.HELP` or `.help` it doesn't matter. We keep the `.` though, for command. We are gonna support chat so we want some differentiation, and `.` is fairly easier to type on mobile. Do we really care about mobile though? This whole thing is not very mobile friendly or friendly at all.
+
 # Phases
 Now let us dive into all the commands you can use. We shall divide each section up by the respective phase they can be used in then go from there. I don't know how much detail I'm going to put into explaining each command's usage. This might be pretty long so I'm not sure. I'm not sure man.
 
 ## Name
 In this phase you're responsible for giving yourself a name. We want you to give yourself a name before you get into game.
-
-## They Are Not Case Sensitive
-You can do `.HELP` or `.help` it doesn't matter. We keep the `.` though, for command. We are gonna support chat so we want some differentiation, and `.` is fairly easier to type on mobile. Do we really care about mobile though? This whole thing is not very mobile friendly or friendly at all.
 
 ##### `.h(elp)`
 Get help explanation for this section.
@@ -66,7 +71,7 @@ Join the endless lobby.
 If you do .THRUST by itself, it'll show all your current THRUSTS. If you add quoted arguments, THRUSTEES and THRUSTERS into your personal pile.
 
 ##### `.U(NTHRUST)`
-Destory all your THRUSTS lol.
+Destroy all your personal THRUSTS lol.
 
 ##### `.w(ho)`
 Shows everyone out and in lobbies.
@@ -74,35 +79,50 @@ Shows everyone out and in lobbies.
 ## In Lobby
 Commands when you are in a lobby. Note that now you'll see some (Chief-Only) commands that only chiefs may do.
 
-##### `.help`
+##### `.h(elp)`
+[See](#help)
 
-##### `.info`
+##### `.i(nfo)`
+Shows info about this lobby.
 
-##### `.leave`
+##### `.l(eave)`
+Leave this lobby.
 
-##### `.THRUST ("yeah _____")`
+##### `.T(HRUST) ("yeah _____")`
+[See](#thrust-im-going-to-f_____unk-a-thrustee-im-going-to-add-a-thruster-im-going-to-add-another-thruster)
 
-##### `.UNTHRUST`
+##### `.U(NTHRUST)`
+[See](#unthrust)
 
-##### `.who`
+##### `.w(ho)`
+Shows everyone in this lobby.
 
-##### `.chief TheOtherSwagger`
+##### `.c(hief) TheOtherSwagger`
+(Chief-Only) Set TheOtherSwagger as the chief.
 
-##### `.house`
+##### `.ho(use)`
+(Chief-Only) Toggle whether to use the house cards.
 
-##### `.kick`
+##### `.k(ick) HeyMan`
+(Chief-Only) Kick HeyMan from the lobby.
 
-##### `.password YOOOOoooo0000`
+##### `.pa(ssword) YOOOOoooo0000`
+(Chief-Only) Set YOOOOoooo0000 as the password for the lobby.
 
-##### `.players 3`
+##### `.pl(ayers) 3`
+(Chief-Only) Set the max amount of players to 3.
 
-##### `.points 3`
+##### `.po(ints) 3`
+(Chief-Only) Set the points 
 
-##### `.start`
+##### `.s(tart)`
+(Chief-Only)
 
-##### `.THRUSTEE`
+##### `.(THRUS)TEE 3`
+(Chief-Only)
 
-##### `.THRUSTER`
+##### `.(THRUS)TER 3`
+(Chief-Only)
 
 ## In Game (Choosing THRUSTEE)
 
