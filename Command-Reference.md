@@ -16,6 +16,8 @@ Also THRUST could also mean adding to your own personal THRUSTEE and THRUSTER co
 
 Yeah when you get selected as the best THRUSTER, you get a point and if you get the max points you win.
 
+Yeah it has to be capitalized.
+
 ## Your THRUSTS ##
 Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with. There is a default set of cards, we call this the house cards, that a lobby by default will use by default. You can toggle this off using `.house`.
 
@@ -126,6 +128,26 @@ Shows everyone in this lobby.
 
 ## In Game (Choosing THRUSTEE)
 
+##### `.h(elp)`
+[See](#help)
+
+##### `.i(nfo)`
+[See](#info)
+
+##### `.l(eave)`
+[See](#leave)
+
+##### `.p(oints)`
+Show who's got how many points in the lobby.
+
+##### `.T(HRUST) 1`
+Choose the THRUSTEE at index 1 to use.
+
+##### `.k(ick) YoloDWAG`
+[See](#kick-heyman)
+
+##### `.e(nd)`
+(Chief-Only) End the game.
 
 ## In Game (Waiting for THRUSTEE)
 
