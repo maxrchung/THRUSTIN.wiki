@@ -61,11 +61,13 @@ The zone outside of lobbies where you can chill and organize yourself.
 
 ### `.THRUST`
 
-### `.THRUST "yeah _____"
+### `.THRUST "yeah _____"`
 
 ### `.UNTHRUST`
 
 ### `.who`
+
+### `.chief TheOtherSwagger`
 
 ## In Game (Choosing THRUSTEE)
 
