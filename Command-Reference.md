@@ -26,64 +26,64 @@ Now let us dive into all the commands you can use. We shall divide each section 
 ## Name
 In this phase you're responsible for giving yourself a name. We want you to give yourself a name before you get into game.
 
-### `.h(elp)`
+##### `.h(elp)`
 Get help explanation for this section.
 
-### `.n(ame) SWAGGYSWAG`
+##### `.n(ame) SWAGGYSWAG`
 Give yourself the name SWAGGYSWAG. Note that you probably shouldn't put spaces in there I'm not sure what's gonna happen probably bad.
 
 ## Out of Lobby
 The zone outside of lobbies where you can chill and organize yourself.
 
-### `.h(elp)`
+##### `.h(elp)`
 
-### `.j(oin) 1`
+##### `.j(oin) 1`
 
-### `.l(ist)`
+##### `.l(ist)`
 
-### `.m(ake)`
+##### `.m(ake)`
 
-### `.n(ame) LEETMAKERiamTHIS`
+##### `.n(ame) LEETMAKERiamTHIS`
 
-### `.p(lay)`
+##### `.p(lay)`
 
-### `.THRUST ("I'm going to f_____unk a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER")`
+##### `.THRUST ("I'm going to f_____unk a THRUSTEE" "I'm going to add a THRUSTER" "I'm going to add another THRUSTER")`
 
-### `.UNTHRUST`
+##### `.UNTHRUST`
 
-### `.who`
+##### `.who`
 
 ## In Lobby
 
-### `.help`
+##### `.help`
 
-### `.info`
+##### `.info`
 
-### `.leave`
+##### `.leave`
 
-### `.THRUST ("yeah _____")`
+##### `.THRUST ("yeah _____")`
 
-### `.UNTHRUST`
+##### `.UNTHRUST`
 
-### `.who`
+##### `.who`
 
-### `.chief TheOtherSwagger`
+##### `.chief TheOtherSwagger`
 
-### `.house`
+##### `.house`
 
-### `.kick`
+##### `.kick`
 
-### `.password YOOOOoooo0000`
+##### `.password YOOOOoooo0000`
 
-### `.players 3`
+##### `.players 3`
 
-### `.points 3`
+##### `.points 3`
 
-### `.start`
+##### `.start`
 
-### `.THRUSTEE`
+##### `.THRUSTEE`
 
-### `.THRUSTER`
+##### `.THRUSTER`
 
 ## In Game (Choosing THRUSTEE)
 
