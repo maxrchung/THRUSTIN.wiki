@@ -18,6 +18,8 @@ Yeah when you get selected as the best THRUSTER, you get a point and if you get 
 
 Yeah it has to be capitalized.
 
+I'm sorry about the rude language, really. I don't know what's wrong with me.
+
 ## Your THRUSTS ##
 Each person can add their own custom THRUSTEE and THRUSTERS. When a game is started, their personal THRUSTS are added into the collective whole to be played around with. There is a default set of cards, we call this the house cards, that a lobby by default will use by default. You can toggle this off using `.house`.
 
@@ -127,6 +129,7 @@ Shows everyone in this lobby.
 (Chief-Only) Set the number of THRUSTERS you can have to 3.
 
 ## In Game (Choosing THRUSTEE)
+When you are the THRUSTEE choosing a THRUSTEE for THRUSTERS to THRUST into.
 
 ##### `.h(elp)`
 [See](#help)
@@ -150,5 +153,70 @@ Choose the THRUSTEE at index 1 to use.
 (Chief-Only) End the game.
 
 ## In Game (Waiting for THRUSTEE)
+When you are a THRUSTER waiting for THRUSTEE to be chosen.
+
+##### `.h(elp)`
+[See](#help)
+
+##### `.i(nfo)`
+[See](#info)
+
+##### `.l(eave)`
+[See](#leave)
+
+##### `.p(oints)`
+[See](#points)
+
+##### `.k(ick) YoloDWAG`
+[See](#kick-heyman)
+
+##### `.e(nd)`
+(Chief-Only) End the game.
+
+## In Game (THRUSTING into chosen THRUSTEE)
+When a THRUSTEE is chosen and you are a THRUSTER ready to THRUST one of your THRUSTERS into the THRUSTEE.
+
+##### `.h(elp)`
+[See](#help)
+
+##### `.i(nfo)`
+[See](#info)
+
+##### `.l(eave)`
+[See](#leave)
+
+##### `.p(oints)`
+[See](#points)
+
+##### `.T(HRUST) 1`
+Choose to use your THRUSTER at index 1 to THRUST into the chosen THRUSTEE. After THRUSTING, you cannot THRUST again. Note that for a THRUSTEE that requires multiple THRUSTERS, you can THRUST the same THRUSTER into it multiple times. I wanted to do this so that you can have more options in the digital era of video games where you are not reliant on physical cards and can have possibilities such as this one.
+
+##### `.k(ick) YoloDWAG`
+[See](#kick-heyman)
+
+##### `.e(nd)`
+[See](#end)
 
 ## In Game (Deciding best THRUSTER)
+When you are the THRUSTEE and ready to pick your favorite THRUST.
+
+##### `.h(elp)`
+[See](#help)
+
+##### `.i(nfo)`
+[See](#info)
+
+##### `.l(eave)`
+[See](#leave)
+
+##### `.p(oints)`
+[See](#points)
+
+##### `.T(HRUST) 1`
+Okay, you select the completed THRUST at index 1 as the best one.
+
+##### `.k(ick) YoloDWAG`
+[See](#kick-heyman)
+
+##### `.e(nd)`
+[See](#end)
